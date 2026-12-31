@@ -1,0 +1,22 @@
+---
+layout: academic
+title: Software
+permalink: /software/
+summary: "Research code for multivariate time series, forecast combination and model selection."
+---
+<p class="introline">Code and replication materials for my papers. The repositories are on <a href="https://github.com/lixixibj">GitHub</a>.</p>
+<div class="softlist">
+  {% assign software = site.publications | sort: "rank" %}
+  {% for item in software %}
+    {% if item.code %}
+    <article class="row">
+      <div class="year">{{ item.language }}</div>
+      <div>
+        <h3><a href="{{ item.code }}">{{ item.tool }}</a></h3>
+        <p>{{ item.software_info }}</p>
+        <p class="links"><a href="{{ item.code }}">GitHub repository <span aria-hidden="true">↗︎</span></a><a href="{{ item.paperurl }}">Paper</a></p>
+      </div>
+    </article>
+    {% endif %}
+  {% endfor %}
+</div>

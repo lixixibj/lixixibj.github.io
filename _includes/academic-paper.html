@@ -1,0 +1,10 @@
+<article class="row publication" id="paper-{{ item.number }}">
+<div class="year">{{ item.pub_year }}</div>
+<div>
+<h3><a href="{{ item.paperurl }}">{{ item.title }}</a></h3>
+<p class="authors">{{ item.authors | escape | replace: "Xixi Li", "<strong>Xixi Li</strong>" }}</p>
+<p class="journal"><em>{{ item.venue }}</em>{{ item.details }}</p>
+{% if item.note %}<p class="meta">{{ item.note }}</p>{% endif %}
+<p class="links"><a href="{{ item.paperurl }}">{{ item.label }}</a>{% if item.preprint %}<a href="{{ item.preprint }}">Preprint</a>{% endif %}{% if item.pdf %}<a href="{{ item.pdf }}">PDF</a>{% endif %}{% if item.code %}<a href="{{ item.code }}">Code <span aria-hidden="true">↗︎</span></a>{% endif %}</p>
+</div>
+</article>

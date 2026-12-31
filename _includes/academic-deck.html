@@ -1,0 +1,3 @@
+{% assign deck = site.static_files | where: "path", "/ai.html" | first %}
+{% unless deck %}{% assign deck = site.static_files | where: "path", "/ai-lite.html" | first %}{% endunless %}
+{% assign slides_url = deck.path | default: "/ai.html" %}

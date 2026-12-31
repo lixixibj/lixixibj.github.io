@@ -1,36 +1,40 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: academic
+title: Talks
 permalink: /talks/
-author_profile: true
+summary: "Selected talks and interactive presentations by Xixi Li."
 ---
-
-{% if site.talkmap_link == true %}
-  <p><a href="{{ '/talkmap.html' | relative_url }}">View the talk map</a></p>
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% if post.slides %}
-    {% assign deck = site.static_files | where: "path", post.slides | first %}
-    {% unless deck %}
-      {% assign deck = site.static_files | where: "path", post.slides_alt | first %}
-    {% endunless %}
-    {% assign slides_url = deck.path | default: post.slides | relative_url %}
-    <div class="list__item">
-      <article class="archive__item">
-        <h2 class="archive__item-title">
-          <a href="{{ slides_url }}" target="_blank" rel="noopener">{{ post.title | escape }}</a>
-        </h2>
-        {% if post.title_zh %}<p lang="zh-CN" style="margin: 0 0 .65em">{{ post.title_zh | escape }}</p>{% endif %}
-        <p class="page__meta">
-          <i class="fa fa-calendar" aria-hidden="true"></i>
-          <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %d, %Y" }}</time>
-        </p>
-        <p class="archive__item-excerpt">{{ post.type | escape }}, {{ post.venue | escape }}, {{ post.location | escape }}</p>
-        <p><a href="{{ slides_url }}" class="btn" style="background-color: #164c86; text-decoration: none" target="_blank" rel="noopener">{{ post.slides_label | default: "Interactive slides" | escape }} <i class="fa fa-external-link" aria-hidden="true"></i></a></p>
-      </article>
+{% include academic-deck.html %}
+<div class="talks">
+  {% assign events = site.talks | sort: "date" | reverse %}
+  {% for talk in events %}
+  {% unless talk.title contains "Relevant Topic in Your Field" %}
+    {% if talk.interactive %}
+    <article class="row" id="beihang-ai">
+      <div class="year">{{ talk.when }}</div>
+      <div>
+        <h3><a href="{{ slides_url }}" target="_blank" rel="noopener">{{ talk.title }}</a></h3>
+        <p lang="zh-CN" class="zh">{{ talk.title_zh }}</p>
+        <p>{{ talk.venue }}</p>
+        <p class="links"><a class="button" href="{{ slides_url }}" target="_blank" rel="noopener">Interactive slides in Chinese <span aria-hidden="true">↗︎</span></a> <a href="{{ talk.url }}">Talk abstract</a></p>
+      </div>
+    </article>
+    {% else %}
+    <article class="row">
+      <div class="year">{{ talk.date | date: "%Y" }}</div>
+      <div><h3><a href="{{ talk.url }}">{{ talk.title }}</a></h3><p>{{ talk.venue }}</p></div>
+    </article>
+    {% endif %}
+  {% endunless %}
+  {% endfor %}
+  {% for event in site.data.earlier_talks %}
+  <article class="row">
+    <div class="year">{{ event.when }}</div>
+    <div>
+      <h3>{% if event.link %}<a href="{{ event.link }}">{{ event.title }}</a>{% else %}{{ event.title }}{% endif %}</h3>
+      <p>{{ event.venue }}</p>
+      {% if event.note %}<p class="meta">{{ event.note }}</p>{% endif %}
     </div>
-  {% else %}
-    {% include archive-single-talk.html %}
-  {% endif %}
-{% endfor %}
+  </article>
+  {% endfor %}
+</div>

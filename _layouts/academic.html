@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless page.url == "/" %}{{ page.title | escape }} · {% endunless %}Xixi Li | Beihang University</title>
+  <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+  <meta name="author" content="Xixi Li">
+  <meta name="theme-color" content="#fcfcfa">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="stylesheet" href="/assets/css/academic.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+  <a href="/" class="brand" aria-label="Xixi Li — Home"{% if page.url == "/" %} aria-current="page"{% endif %}>
+    <svg width="43" height="30" viewBox="0 0 48 34" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <path d="M2 26L11 15L18 22L27 12L36 16L46 4" stroke="#164e80"/>
+      <path d="M2 9L11 18L18 14L27 22L36 16L46 25" stroke="#168579"/>
+      <circle cx="36" cy="16" r="3.8" fill="#14385f" stroke="#fcfcfa" stroke-width="1.25"/>
+    </svg><span>{% if page.url == "/" %}Home{% else %}Xixi Li{% endif %}</span>
+  </a>
+  <nav aria-label="Main">{% for entry in site.data.navigation.main %}
+    <a href="{{ entry.url }}"{% if page.url contains entry.url %} aria-current="page"{% endif %}>{{ entry.title | escape }}</a>{% endfor %}
+  </nav>
+</div></header>
+<main id="main" class="wrap{% unless page.url == '/' %} inner{% endunless %}">
+{% if page.url != "/" %}<h1>{{ page.title | escape }}</h1>{% endif %}
+{{ content }}
+</main>
+<footer><div class="wrap foot"><span>© {{ site.time | date: "%Y" }} Xixi Li <span lang="zh-CN">李茜茜</span></span>
+<div><a href="{{ site.author.uri }}">Beihang University</a><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><a href="/sitemap/">Sitemap</a></div>
+</div></footer>
+</body>
+</html>

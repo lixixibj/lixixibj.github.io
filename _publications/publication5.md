@@ -1,10 +1,27 @@
 ---
-title: "Improving forecasting by subsampling seasonal time series."
-collection: publications
-permalink: https://www.tandfonline.com/doi/full/10.1080/00207543.2021.2022800
-excerpt: 'Xixi Li, Fotios Petropoulos, Yanfei Kang.'
-date: 2022-01-17
-venue: 'International Journal of Production Research'
-paperurl: 'https://www.tandfonline.com/doi/full/10.1080/00207543.2021.2022800'
+layout: academic
+title: Improving forecasting by subsampling seasonal time series
+number: 5
+permalink: /publications/publication5/
+rank: 5
+pub_year: 2023
+group: Journal articles
+authors: Xixi Li, Fotios Petropoulos, Yanfei Kang
+venue: International Journal of Production Research
+label: Journal article
+paperurl: https://doi.org/10.1080/00207543.2021.2022800
+details: ', 61(3), 976–992'
+preprint: https://arxiv.org/abs/2101.00827
+code: https://github.com/lixixibj/foss
+tool: foss
+language: R
+software_info: Construct subseries that retain seasonal patterns, fit forecasting models and combine the resulting forecasts.
 ---
-[Journal version](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/viewer.html?pdfurl=https%3A%2F%2Fwww.tandfonline.com%2Fdoi%2Fpdf%2F10.1080%2F00207543.2021.2022800%3Fcasa_token%3DUvM0PEcdewwAAAAA%3AP6hH7MCKMA4dPtAJtKjN7Z4M-0YbPhEgJRXrFYg2kL6-LAqPrEsAem-G8IWfRt565XviksfLbkV2gQ)
+
+<div class="detail">
+<p>{{ page.authors | escape }}</p>
+<p><em>{{ page.venue }}</em>{{ page.details }} · {{ page.pub_year }}</p>
+{% if page.note %}<p class="meta">{{ page.note }}</p>{% endif %}
+<p class="links"><a href="{{ page.paperurl }}">{{ page.label }}</a>{% if page.preprint %}<a href="{{ page.preprint }}">Preprint</a>{% endif %}{% if page.pdf %}<a href="{{ page.pdf }}">PDF</a>{% endif %}{% if page.code %}<a href="{{ page.code }}">Code</a>{% endif %}</p>
+<p><a href="/publications/">← All publications</a></p>
+</div>

@@ -1,0 +1,154 @@
+:root {
+  --ink:#152e49; --body:#243c50; --muted:#52677a; --link:#145783; --accent:#086d62;
+  --paper:#fcfcfa; --stroke:#d4dfe3; --serif:Georgia,"Iowan Old Style","Times New Roman","Noto Serif CJK SC",serif;
+}
+* {box-sizing:border-box}
+html {background:var(--paper); color:var(--body); scroll-padding-top:28px}
+body {margin:0; font:17px/1.63 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"PingFang SC","Microsoft YaHei",sans-serif; -webkit-font-smoothing:antialiased}
+a {color:var(--link); text-decoration:underline; text-decoration-color:#a6bdce; text-underline-offset:.2em; text-decoration-thickness:1px; overflow-wrap:anywhere}
+a:hover {color:var(--accent); text-decoration-color:currentColor}
+a:focus-visible {outline:3px solid #ce7b29; outline-offset:4px}
+.skip {position:fixed; top:-120px; left:10px; padding:10px; background:white; z-index:4}
+.skip:focus {top:10px}
+.wrap {width:88%; max-width:1080px; margin:0 auto}
+.top {border-top:4px solid var(--ink); border-bottom:1px solid var(--stroke)}
+.bar,.brand,nav,.contact,.sectiontop,.foot,.foot div,.cvtop,.links {display:flex; align-items:center; flex-wrap:wrap}
+.bar,.sectiontop,.foot,.cvtop {justify-content:space-between}
+.bar {display:grid; grid-template-columns:150px minmax(0,1fr); min-height:79px; gap:14px}
+.bar a {text-decoration:none; color:var(--ink)}
+.brand {flex-wrap:nowrap; flex-shrink:0; gap:10px; font:normal 24px/1.2 var(--serif); font-weight:600}
+nav {justify-content:flex-end; gap:0 29px; flex-wrap:nowrap; flex-shrink:0}
+.brand,.bar a,.sectiontop h2,.sectiontop a {white-space:nowrap;overflow-wrap:normal}
+nav a {font-size:15px; font-weight:550; padding:8px 0; border-bottom:2px solid transparent}
+nav a[aria-current],nav a:hover {color:var(--accent); border-color:var(--accent)}
+main.wrap {padding-top:56px; padding-bottom:77px; min-height:calc(100vh - 178px)}
+main.inner {max-width:910px}
+h1,h2,h3 {font-family:var(--serif); font-weight:500; color:var(--ink); margin:0; text-wrap:pretty}
+h1 {font-size:46px; line-height:1.16; letter-spacing:-.033em; margin-bottom:36px}
+h2 {font-size:30px; line-height:1.24; letter-spacing:-.02em}
+h3 {font-size:23px; line-height:1.31; letter-spacing:-.012em}
+h3 a {text-decoration:none; color:var(--ink)}
+h3 a:hover {text-decoration:underline; text-decoration-thickness:1px}
+p {margin:0 0 13px}
+.intro {display:grid; grid-template-columns:26% 1fr; column-gap:5.7%; align-items:center}
+.portrait {overflow:hidden; border-radius:3px; background:#e4eaf0; height:356px}
+.portrait img {object-fit:cover; object-position:35% 39%; width:100%; height:100%; display:block}
+.bio h1 {font-size:60px; font-weight:500; margin:0 0 9px; line-height:1.08}
+.bio h1 span {margin-left:.23em; font:400 31px/1.1 "Songti SC","Noto Serif CJK SC",serif; letter-spacing:.04em; color:#315672; white-space:nowrap}
+.position {font-size:19px; font-weight:600; margin-bottom:0; color:var(--ink)}
+.affiliation {font-size:16px; line-height:1.55; margin:2px 0 18px; color:var(--muted)}
+.contact {gap:7px 23px; margin-top:18px; font-size:15px; font-weight:600}
+.homegrid {display:grid; grid-template-columns:1.32fr 1fr; column-gap:7.4%; margin-top:62px}
+.sectiontop,.inner h2 {padding-bottom:14px; border-bottom:1px solid #97acbb}
+.sectiontop {align-items:baseline; gap:8px 15px}
+.sectiontop a,.minor,.links {font-size:15px; font-weight:600}
+.sectiontop a,.minor {text-decoration:none}
+.sectiontop a:hover,.minor:hover {text-decoration:underline}
+.feature {padding:23px 0}
+.feature+.feature,.row+.row {border-top:1px solid var(--stroke)}
+.feature p:not(.eyeline) {font-size:16px; margin:8px 0 3px; color:var(--muted)}
+.eyeline,.row p.eyeline {font-size:12px; line-height:1.45; font-weight:700; text-transform:uppercase; letter-spacing:.085em; color:var(--accent); margin:0 0 8px}
+.news {padding:0; list-style:none; margin:23px 0 0; font-size:16px; line-height:1.58}
+.news li {display:grid; grid-template-columns:83px 1fr; column-gap:7px; margin-bottom:22px}
+.news time,.year,dt {font-size:15px; font-weight:600; line-height:1.6; color:var(--muted); font-variant-numeric:tabular-nums}
+.news time {font-size:14px; padding-top:2px; color:var(--accent)}
+.inner section+section {margin-top:43px}
+.inner h2 {margin:0 0 2px; font-size:27px}
+.inner h2+p {margin-top:18px}
+.inner .introline {margin:-16px 0 38px}
+.row {display:grid; grid-template-columns:142px minmax(0,1fr); column-gap:20px; padding:26px 0 28px}
+.row>div {min-width:0}
+.year {padding-top:3px; color:var(--accent)}
+.row p {font-size:16.5px; margin:7px 0 0}
+.row .meta,.meta {font-size:15px; color:var(--muted)}
+.row .links,.links {margin:11px 0 0; gap:7px 18px; font-size:15px}
+.row p.zh,.zh {font-size:16px; font-weight:400; color:#345976; line-height:1.7}
+h3 .zh {display:inline-block; font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif; margin-left:5px}
+.row .journal {margin:2px 0 0; color:var(--muted)}
+.publication {grid-template-columns:72px minmax(0,1fr)}
+.publication h3 {font-size:22px}
+.grant h3 {font-size:24px}
+.inner .row:last-child {padding-bottom:7px}
+.talks,.softlist,.cvtop {border-top:1px solid #97acbb}
+.talks .row {grid-template-columns:123px minmax(0,1fr)}
+.cvtop {padding-top:13px; gap:6px; margin:-14px 0 40px}
+.detail {max-width:720px}
+.button,.button:hover {display:inline-block; background:var(--ink); font-size:15px; font-weight:600; color:white; padding:9px 16px; border-radius:4px; text-decoration:none}
+.button:hover {background:var(--accent)}
+.timeline {display:grid; margin:18px 0 0; grid-template-columns:165px minmax(0,1fr); column-gap:21px; row-gap:17px}
+dt {padding-top:2px; color:var(--accent)}
+dd {margin:0}
+#awards .timeline {grid-template-columns:74px minmax(0,1fr)}
+.people {line-height:2}
+.sitemap {padding-left:20px}
+.sitemap li {margin:10px 0}
+footer {border-top:1px solid var(--stroke); color:var(--muted)}
+.foot {font-size:14px; min-height:88px; padding:16px 0; gap:9px 20px}
+.foot div {gap:6px 23px; justify-content:flex-end; flex:1 1 460px}
+.foot a {text-decoration:none}
+.foot span[lang] {margin-left:4px}
+@media (max-width:990px) {
+  .wrap {width:90%}
+  nav {column-gap:18px}
+  .intro {grid-template-columns:26% 1fr; column-gap:4.5%}
+  .portrait {height:326px}
+  .homegrid {column-gap:5%;grid-template-columns:1.13fr 1fr}
+  .bar {padding:15px 0}
+  .sectiontop h2 {font-size:26px}
+  .bio h1 {font-size:50px}
+}
+@media (max-width:800px) {
+  .bar {display:block; padding:16px 0 11px}
+  .brand {width:fit-content}
+  nav {justify-content:flex-start; margin-top:6px; gap:0 20px; flex-wrap:wrap}
+  .homegrid {grid-template-columns:100%; margin-top:42px; row-gap:28px}
+  main.wrap {padding-top:38px; padding-bottom:56px}
+  .bio h1 span {font-size:26px}
+  .intro {align-items:start}
+  .portrait {height:260px}
+}
+@media (max-width:650px) {
+  body {font-size:16px}
+  .wrap {width:89%}
+  .brand {font-size:22px}
+  .brand svg {width:33px; height:23px}
+  nav {display:grid; grid-template-columns:max-content max-content max-content; justify-content:space-between; gap:0 4px; justify-items:start}
+  nav a {font-size:14px; padding:6px 0 4px}
+  main.wrap {padding-top:28px; padding-bottom:48px}
+  h1 {font-size:36px; margin-bottom:28px}
+  h3,.grant h3,.publication h3 {font-size:21px}
+  .intro {display:block}
+  .portrait {float:right; width:29%; max-width:133px; height:139px; margin:0 0 15px 15px}
+  .bio h1 {font-size:39px; line-height:1.15; margin-bottom:10px}
+  .bio h1 span {font-size:20px; margin-left:3px}
+  .position {font-size:16px; line-height:1.45}
+  .affiliation {font-size:14px; margin:7px 0 19px}
+  .affiliation+p {clear:both}
+  .contact {gap:6px 17px}
+  .sectiontop {gap:5px; padding-bottom:11px}
+  .sectiontop h2 {font-size:24px}
+  .sectiontop a {font-size:14px}
+  .row,.publication,.talks .row {display:block; padding:21px 0 24px}
+  .year {margin-bottom:6px}
+  .row p {font-size:16px}
+  .timeline {display:block}
+  dt {margin-top:17px; margin-bottom:3px}
+  .inner section+section {margin-top:34px}
+  .foot {padding:22px 0}
+  .foot div {gap:6px 15px; justify-content:flex-start}
+  .news li {grid-template-columns:77px 1fr}
+}
+@media (max-width:350px) {
+ nav a {font-size:12.5px}
+ .bio h1 span {display:block; margin-top:5px}
+ .portrait {height:122px}
+}
+@media print {
+  body {background:white; font-size:11pt}
+  .top,.skip,footer {display:none}
+  .wrap {width:100%}
+  main.wrap {padding:0}
+  article,dt,dd {break-inside:avoid}
+  h1,h2,h3 {break-after:avoid}
+  a {text-decoration:none}
+}

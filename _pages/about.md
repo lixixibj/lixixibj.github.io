@@ -1,51 +1,44 @@
 ---
+layout: academic
+title: "Xixi Li"
 permalink: /
-title: "About me"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-He is a tenure-track Associate Professor in the Department of Quantitative Economics and Business Statistics at Beihang University. Before joining Beihang, he was a Postdoctoral Researcher in the Department of Management Science and Engineering at Tsinghua University, where he worked on time series forecasting and causal inference under the supervision of Prof. [Xiaojie Mao](https://scholar.google.com/citations?user=XtSSJm0AAAAJ&hl=en). His postdoctoral research was supported by the Shuimu Tsinghua Scholar Program.
-
-He received his Ph.D. in Statistics from The University of Manchester under the supervision of Dr. [Jingsong Yuan](https://research.manchester.ac.uk/en/persons/jingsong.yuan). He welcomes opportunities for collaboration and academic discussion in statistical time series forecasting and causal inference. Please feel free to contact him at [xixili0720@gmail.com](mailto:xixili0720@gmail.com).
-
-
-## Recent News
-
-* **Jul 2026** — Joined Beihang University as a tenure-track Associate Professor.
-* **Jun 2026** — Completed my postdoctoral research at Tsinghua University.
-* **Jul 2024** — Excited to start a new journey as a Postdoctoral Researcher at Tsinghua University.
-* **Jun 2024** — Honored to be selected for the Shuimu Tsinghua Scholar Program (acceptance rate: 1/28).
-* **Mar 2024** — Completed Ph.D. studies at The University of Manchester.
-* **Jul 2023** — Recipient of the Chinese Government Award for Outstanding Self-Financed Students Abroad (awarded to 600 outstanding young talents worldwide).
-* **Sep 2019** — Recipient of the Dean's Doctoral Scholarship Award at The University of Manchester.
-
-## Research Interests
-
-* Statistical time series forecasting
-* Forecast combination
-* Causal inference
-* Statistical machine learning
-* Data-driven decision making
-
-## Education
-
-* **Sep 2019 — Jan 2024** | Ph.D. in Statistics, The University of Manchester, UK
-* **Sep 2016 — Jul 2019** | M.Eng. in Industrial Engineering, Beihang University, China
-* **Sep 2013 — Jul 2016** | B.Ec. in Applied Mathematics, Beihang University, China
-* **Sep 2012 — Jul 2016** | B.Ec. in Information Management and Information Systems, Beihang University, China
-
-## Research Collaborators
-
-* [Prof. James W. Taylor](https://scholar.google.com/citations?user=c4cKEuQAAAAJ&hl=en), University of Oxford
-* [Prof. Xiaojie Mao](https://scholar.google.com/citations?user=XtSSJm0AAAAJ&hl=en), Tsinghua University
-* [Dr. Jingsong Yuan](https://research.manchester.ac.uk/en/persons/jingsong.yuan), The University of Manchester
-* [Prof. Xiaochun Meng](https://scholar.google.com/citations?user=bvSY1poAAAAJ&hl=en), University of Bath
-* [Prof. Fotios Petropoulos](https://scholar.google.com/citations?user=KnMcKe0AAAAJ&hl=en), University of Bath
-* [Prof. Yanfei Kang](https://scholar.google.com/citations?user=SLQhftoAAAAJ&hl=en), Beihang University
-* [Prof. Feng Li](https://scholar.google.com/citations?user=IN2QMXYAAAAJ&hl=en), Peking University
-
-<a href="https://clustrmaps.com/site/1bvk5" title="Visit tracker"><img src="//www.clustrmaps.com/map_v2.png?d=QQlfacD5mErt4Pon60i9hbscPf5FXpzWt1H_6iWpN8s&cl=ffffff" /></a>
+<section class="intro">
+  <div class="portrait"><img src="/images/xixi-li.jpg" alt="Xixi Li on the Tsinghua University campus" width="810" height="1440"></div>
+  <div class="bio">
+    <h1>Xixi Li <span lang="zh-CN">李茜茜</span></h1>
+    <p class="position">Tenure-track Associate Professor</p>
+    <p class="affiliation">Department of Quantitative Economics and Business Statistics<br>School of Economics and Management, <a href="{{ site.author.uri }}">Beihang University</a></p>
+    <p>I study how to combine forecasts and use them to make decisions. When stores and regional offices forecast sales independently, how can we make their forecasts add up while improving accuracy?</p>
+    <p>My research also covers time series modelling, causal inference and statistical machine learning. I earned my PhD in Statistics at The University of Manchester, then held a Shuimu postdoctoral fellowship at Tsinghua University.</p>
+    <div class="contact"><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a><a href="{{ site.author.googlescholar }}">Google Scholar</a><a href="https://github.com/{{ site.author.github }}">GitHub</a><a href="{{ site.author.orcid }}">ORCID</a></div>
+  </div>
+</section>
+<div class="homegrid">
+  <section>
+    <div class="sectiontop"><h2>Selected research</h2><a href="/publications/">All publications <span aria-hidden="true">→</span></a></div>
+{% assign featured = site.publications | where: "featured", true | sort: "rank" %}
+{% for item in featured %}
+<article class="feature">
+  <p class="eyeline">{{ item.shortvenue }} · {{ item.pub_year }}</p>
+  <h3><a href="{{ item.paperurl }}">{{ item.title }}</a></h3>
+  <p>{{ item.brief }}</p>
+  {% if item.code %}<a class="minor" href="{{ item.code }}">View code <span aria-hidden="true">↗︎</span></a>{% endif %}
+</article>
+{% endfor %}
+  </section>
+  <section>
+<div class="sectiontop"><h2>Recent news</h2></div>
+<ul class="news">
+  <li><time datetime="2026-12">Dec 2026</time><div>I gave a <a href="/talks/#beihang-ai">talk for undergraduates</a> at Beihang on statistical judgment in the age of generative AI.</div></li>
+  <li><time datetime="2026-08">Aug 2026</time><div>I received a <a href="/grants/#nsfc">Young Scientists Fund (Category C) grant</a> from the National Natural Science Foundation of China.</div></li>
+  <li><time datetime="2026-07">Jul 2026</time><div>I joined <a href="{{ site.author.uri }}">Beihang University</a> as a tenure-track associate professor.</div></li>
+  <li><time datetime="2025-11">Nov 2025</time><div>I received a <a href="/grants/#postdoc">China Postdoctoral Science Foundation grant</a> for research on time-varying VAR models.</div></li>
+</ul>
+<a class="minor" href="/cv/">Education and appointments <span aria-hidden="true">→</span></a>
+  </section>
+</div>
