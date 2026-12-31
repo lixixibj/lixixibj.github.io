@@ -36,7 +36,6 @@ redirect_from:
 <div class="sectiontop"><h2>Recent news</h2></div>
 <ul class="news">
   <li><time datetime="2026-12">Dec 2026</time><div>I gave a <a href="/talks/#beihang-ai">talk for undergraduates</a> at Beihang on statistical judgment in the age of generative AI.</div></li>
-  <li><time datetime="2026-11">Nov 2026</time><div>I work on dynamic forecasting and simulation modelling for an <a href="/grants/#nsfc-major">NSFC Major Program subproject</a> led by Xiaojie Mao at Tsinghua University.</div></li>
   <li><time datetime="2026-08">Aug 2026</time><div>I received a <a href="/grants/#nsfc">Young Scientists Fund (Category C) grant</a> from the National Natural Science Foundation of China.</div></li>
   <li><time datetime="2026-07">Jul 2026</time><div>I joined <a href="{{ site.author.uri }}">Beihang University</a> as a tenure-track associate professor.</div></li>
   <li><time datetime="2025-11">Nov 2025</time><div>I received a <a href="/grants/#postdoc">China Postdoctoral Science Foundation grant</a> for research on time-varying VAR models.</div></li>
